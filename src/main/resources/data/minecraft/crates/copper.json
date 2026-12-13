@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "minecraft:copper_block",
+      "count": 9
+    }
+  ],
+  "output": "minecraft:copper_ingot",
+  "fill_texture": "minecraft:block/copper_block"
+}

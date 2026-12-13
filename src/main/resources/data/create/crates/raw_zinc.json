@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "create:raw_zinc_block",
+      "count": 9
+    }
+  ],
+  "output": "create:raw_zinc",
+  "fill_texture": "create:block/raw_zinc_block"
+}

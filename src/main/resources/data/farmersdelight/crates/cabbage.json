@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "farmersdelight:cabbage_crate",
+      "count": 9
+    }
+  ],
+  "output": "farmersdelight:cabbage",
+  "fill_texture": "farmersdelight:block/cabbage_crate_top"
+}

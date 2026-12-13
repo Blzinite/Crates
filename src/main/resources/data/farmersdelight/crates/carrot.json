@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "values": [
+    {
+      "id": "farmersdelight:carrot_crate",
+      "count": 9
+    }
+  ],
+  "output": "minecraft:carrot",
+  "fill_texture": "farmersdelight:block/carrot_crate_top"
+}

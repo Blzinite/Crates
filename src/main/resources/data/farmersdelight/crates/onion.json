@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "farmersdelight:onion_crate",
+      "count": 9
+    }
+  ],
+  "output": "farmersdelight:onion",
+  "fill_texture": "farmersdelight:block/onion_crate_top"
+}

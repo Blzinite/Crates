@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "minecraft:diamond_block",
+      "count": 9
+    }
+  ],
+  "output": "minecraft:diamond",
+  "fill_texture": "minecraft:block/diamond_block"
+}

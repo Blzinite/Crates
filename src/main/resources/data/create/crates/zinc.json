@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "create:zinc_block",
+      "count": 9
+    }
+  ],
+  "output": "create:zinc_ingot",
+  "fill_texture": "create:block/zinc_block"
+}

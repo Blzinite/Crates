@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "minecraft:raw_iron_block",
+      "count": 9
+    }
+  ],
+  "output": "minecraft:raw_iron",
+  "fill_texture": "minecraft:block/raw_iron_block"
+}

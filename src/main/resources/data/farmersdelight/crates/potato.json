@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "farmersdelight:potato_crate",
+      "count": 9
+    }
+  ],
+  "output": "minecraft:potato",
+  "fill_texture": "farmersdelight:block/potato_crate_top"
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "farmersdelight:tomato_crate",
+      "count": 9
+    }
+  ],
+  "output": "farmersdelight:tomato",
+  "fill_texture": "farmersdelight:block/tomato_crate_top"
+}

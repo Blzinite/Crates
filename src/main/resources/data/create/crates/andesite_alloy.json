@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "create:andesite_alloy_block",
+      "count": 9
+    }
+  ],
+  "output": "create:andesite_alloy",
+  "fill_texture": "create:block/andesite_block"
+}

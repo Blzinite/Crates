@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "create:brass_block",
+      "count": 9
+    }
+  ],
+  "output": "create:brass_ingot",
+  "fill_texture": "create:block/brass_block"
+}

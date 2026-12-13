@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "values": [
+    {
+      "id": "farmersdelight:beetroot_crate",
+      "count": 9
+    }
+  ],
+  "output": "minecraft:beetroot",
+  "fill_texture": "farmersdelight:block/beetroot_crate_top"
+}
