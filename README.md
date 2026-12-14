@@ -5,7 +5,9 @@
 
 # Features
 ## - Adds crates that can hold up to 8 stacks of materials
-⚠️The crates won't be able to hold all items only ones defined by the datapack, idea was the crates are only supposed to hold raw materials
+> [!WARNING]
+> Crates are only ones defined by the datapack
+> this is because the crates were designed to only hold raw materials
 ## - Visible filling up as crate gets full, as well as comparator signal
 ![image](https://media.forgecdn.net/attachments/description/null/description_537183b2-0be0-4523-a954-af044b0b6d94.png)
 
